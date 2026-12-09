@@ -1,0 +1,329 @@
+{
+  "entities": {
+    "CodePost": {
+      "title": "CodePost",
+      "description": "A community-submitted Downloader shortcode publication for an application.",
+      "type": "object",
+      "properties": {
+        "authorId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the publishing user."
+        },
+        "authorName": {
+          "type": "string",
+          "description": "Public display name of the author (no PII or email)."
+        },
+        "appName": {
+          "type": "string",
+          "description": "Name of the application shared by the user (1-60 chars)."
+        },
+        "downloaderCode": {
+          "type": "string",
+          "description": "Downloader by AFTVnews short code for the application (1-20 chars)."
+        },
+        "category": {
+          "type": "string",
+          "enum": ["STREAMING", "LIVE_TV", "PLAYERS", "UTILITIES", "GAMES", "OTHER"],
+          "description": "Optional application category tag."
+        },
+        "appVersion": {
+          "type": "string",
+          "description": "Optional application version label (0-20 chars, e.g. 'v4.2')."
+        },
+        "deviceTarget": {
+          "type": "string",
+          "enum": ["ALL", "TV", "MOBILE"],
+          "description": "Optional target device compatibility ('ALL', 'TV', or 'MOBILE')."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional short release note or description (0-140 chars)."
+        },
+        "heartsCount": {
+          "type": "integer",
+          "description": "Total number of community hearts received by this post (>= 0)."
+        },
+        "copiesCount": {
+          "type": "integer",
+          "description": "Total number of times users copied this Downloader code (>= 0)."
+        },
+        "reportsCount": {
+          "type": "integer",
+          "description": "Total number of broken-code reports submitted by users (>= 0)."
+        },
+        "verified": {
+          "type": "boolean",
+          "description": "Whether an admin verified this Downloader code."
+        },
+        "pinned": {
+          "type": "boolean",
+          "description": "Whether an admin pinned this post to the top of the feed."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["public"],
+          "description": "Community feed visibility flag, always 'public'."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the post was published (clients must submit FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last update (clients must submit FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "authorId",
+        "authorName",
+        "appName",
+        "downloaderCode",
+        "heartsCount",
+        "visibility",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "UserPostInteraction": {
+      "title": "UserPostInteraction",
+      "description": "Per-user record referencing a CodePost (heart, bookmark, or broken-code report).",
+      "type": "object",
+      "properties": {
+        "postId": {
+          "type": "string",
+          "description": "Document ID of the referenced CodePost."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the interaction was created (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "postId",
+        "createdAt"
+      ]
+    },
+    "AppRemoteConfig": {
+      "title": "AppRemoteConfig",
+      "description": "Global admin-controlled configuration for maintenance kill switch, force update, and live announcement banner.",
+      "type": "object",
+      "properties": {
+        "maintenanceEnabled": {
+          "type": "boolean",
+          "description": "When true, blocks non-admin users with the maintenance screen."
+        },
+        "maintenanceMessage": {
+          "type": "string",
+          "description": "Message shown during maintenance mode (0-300 chars)."
+        },
+        "minVersionCode": {
+          "type": "integer",
+          "description": "Minimum required Android versionCode (1-999999)."
+        },
+        "forceUpdateMessage": {
+          "type": "string",
+          "description": "Message shown when a forced update is required (0-300 chars)."
+        },
+        "updateDownloaderCode": {
+          "type": "string",
+          "description": "Optional Downloader code for installing the latest app version (0-20 chars)."
+        },
+        "updateUrl": {
+          "type": "string",
+          "description": "Optional HTTPS link for downloading the latest version (0-300 chars)."
+        },
+        "bannerEnabled": {
+          "type": "boolean",
+          "description": "When true, displays the live community announcement banner."
+        },
+        "bannerMessage": {
+          "type": "string",
+          "description": "Announcement banner text (0-200 chars)."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the last config update (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "maintenanceEnabled",
+        "maintenanceMessage",
+        "minVersionCode",
+        "forceUpdateMessage",
+        "updateDownloaderCode",
+        "updateUrl",
+        "bannerEnabled",
+        "bannerMessage",
+        "updatedAt"
+      ]
+    },
+    "BannedUser": {
+      "title": "BannedUser",
+      "description": "Admin-managed record suspending a user from publishing or interacting.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "UID of the suspended user."
+        },
+        "userName": {
+          "type": "string",
+          "description": "Display name recorded at ban time (1-50 chars)."
+        },
+        "reason": {
+          "type": "string",
+          "description": "Reason shown to the suspended user (1-200 chars)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the suspension was applied (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "userName",
+        "reason",
+        "createdAt"
+      ]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Public creator profile with display name, avatar/photo URL, and optional Telegram channel link (no PII).",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the profile owner."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Public community display name (1-50 chars)."
+        },
+        "photoUrl": {
+          "type": "string",
+          "description": "Optional HTTPS avatar image URL (0-500 chars)."
+        },
+        "avatarPreset": {
+          "type": "string",
+          "enum": ["DOWNLOAD", "BOLT", "TV", "ROCKET", "GAMEPAD", "FIRE", "STAR", "SHIELD"],
+          "description": "Fallback Downloader-themed avatar icon preset."
+        },
+        "telegramUrl": {
+          "type": "string",
+          "description": "Optional Telegram channel URL starting with https://t.me/ or https://telegram.me/."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["public"],
+          "description": "Public visibility flag, always 'public'."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the profile was updated (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "photoUrl",
+        "avatarPreset",
+        "telegramUrl",
+        "visibility",
+        "updatedAt"
+      ]
+    },
+    "VerifiedCreator": {
+      "title": "VerifiedCreator",
+      "description": "Admin-managed verification badge for authentic creators, modders, and official staff to prevent profile impersonation.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the verified creator."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Known display name of the verified creator (1-50 chars)."
+        },
+        "badgeType": {
+          "type": "string",
+          "enum": ["CREATOR", "MODDER", "OFFICIAL"],
+          "description": "Type of verification checkmark badge displayed next to the profile name."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["public"],
+          "description": "Public visibility flag, always 'public'."
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when verification was granted (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "displayName",
+        "badgeType",
+        "visibility",
+        "verifiedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/code_posts/{postId}": {
+      "schema": {
+        "$ref": "#/entities/CodePost"
+      },
+      "description": "Shared community feed of Downloader codes with categories, hearts, copies, reports, verification, and pinning."
+    },
+    "/users/{userId}/hearts/{postId}": {
+      "schema": {
+        "$ref": "#/entities/UserPostInteraction"
+      },
+      "description": "Per-user subcollection tracking hearted CodePosts, atomically synced with CodePost.heartsCount."
+    },
+    "/users/{userId}/bookmarks/{postId}": {
+      "schema": {
+        "$ref": "#/entities/UserPostInteraction"
+      },
+      "description": "Per-user subcollection of saved favorite CodePosts."
+    },
+    "/users/{userId}/reports/{postId}": {
+      "schema": {
+        "$ref": "#/entities/UserPostInteraction"
+      },
+      "description": "Per-user subcollection tracking broken-code reports, atomically synced with CodePost.reportsCount."
+    },
+    "/app_config/{configId}": {
+      "schema": {
+        "$ref": "#/entities/AppRemoteConfig"
+      },
+      "description": "Global app configuration document ('global') for kill switch, force update, and announcement banner."
+    },
+    "/banned_users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/BannedUser"
+      },
+      "description": "Admin-managed collection of suspended user accounts."
+    },
+    "/public_profiles/{userId}": {
+      "schema": {
+        "$ref": "#/entities/PublicProfile"
+      },
+      "description": "Public creator profiles storing editable display name, photo URL, avatar preset, and Telegram channel link."
+    },
+    "/verified_creators/{userId}": {
+      "schema": {
+        "$ref": "#/entities/VerifiedCreator"
+      },
+      "description": "Admin-only verified creator/modder registry so authentic profiles show Instagram/X-style checkmarks that cannot be forged."
+    }
+  }
+}

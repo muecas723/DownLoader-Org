@@ -1,0 +1,317 @@
+<resources>
+    <string name="app_name">Downloader Comunitario</string>
+    <string name="app_subtitle">Códigos compartidos por la comunidad</string>
+
+    <!-- Auth Screen -->
+    <string name="auth_headline">Downloader Comunitario</string>
+    <string name="auth_tagline">Descubre, comparte y vota los mejores códigos Downloader de tus aplicaciones favoritas.</string>
+    <string name="auth_feature_share">Publica códigos con solo el nombre y el código</string>
+    <string name="auth_feature_rank">Los códigos con más corazones suben primero</string>
+    <string name="auth_feature_sync">Comunidad actualizada en tiempo real</string>
+    <string name="auth_sign_in_google">Continuar con Google</string>
+    <string name="auth_signing_in">Iniciando sesión…</string>
+    <string name="auth_error_missing_config">Falta la configuración de Google Sign-In.</string>
+    <string name="auth_error_generic">No se pudo iniciar sesión. Intenta de nuevo.</string>
+
+    <!-- Navigation & Sorting -->
+    <string name="sort_by_hearts">Más corazones</string>
+    <string name="sort_by_date">Más recientes</string>
+    <string name="filter_bookmarks">Guardados</string>
+    <string name="filter_my_posts">Mis aportes</string>
+    <string name="search_placeholder">Buscar app o código…</string>
+    <string name="clear_search_cd">Limpiar búsqueda</string>
+
+    <!-- Categories -->
+    <string name="cat_all">Todas</string>
+    <string name="cat_streaming">Streaming</string>
+    <string name="cat_live_tv">TV en vivo</string>
+    <string name="cat_players">Reproductores</string>
+    <string name="cat_utilities">Utilidades</string>
+    <string name="cat_games">Juegos</string>
+    <string name="cat_other">Otros</string>
+    <string name="field_category_label">Categoría (opcional)</string>
+
+    <!-- Feed & Cards -->
+    <string name="action_publish_code">Publicar código</string>
+    <string name="action_copy_code">Copiar</string>
+    <string name="action_copied">Copiado</string>
+    <string name="action_share_cd">Compartir código</string>
+    <string name="action_heart_cd">Dar corazón</string>
+    <string name="action_unheart_cd">Quitar corazón</string>
+    <string name="action_bookmark_cd">Guardar en favoritos</string>
+    <string name="action_unbookmark_cd">Quitar de favoritos</string>
+    <string name="action_report_broken">Reportar código caído</string>
+    <string name="action_already_reported">Ya reportaste este código</string>
+    <string name="action_more_options_cd">Más opciones</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_sign_out">Cerrar sesión</string>
+    <string name="action_retry">Reintentar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="label_downloader_code">CÓDIGO DOWNLOADER</string>
+    <string name="label_published_by">Por %1$s</string>
+    <string name="label_top_rank">TOP #%1$d</string>
+    <string name="label_pinned">FIJADO</string>
+    <string name="label_verified">VERIFICADO</string>
+    <string name="label_reported_warning">Posible código caído (%1$d)</string>
+    <string name="label_copies_count">%1$d copias</string>
+    <string name="label_posts_count_one">1 código</string>
+    <string name="label_posts_count">%1$d códigos</string>
+    <string name="label_community_user">Usuario</string>
+
+    <!-- Publish / Edit Sheet -->
+    <string name="sheet_publish_title">Publicar código Downloader</string>
+    <string name="sheet_edit_title">Editar publicación</string>
+    <string name="sheet_publish_subtitle">Ingresa el nombre de la aplicación y su código Downloader.</string>
+    <string name="field_app_name_label">Nombre de la aplicación</string>
+    <string name="field_app_name_placeholder">Ej. SmartTube, Kodi, VLC</string>
+    <string name="field_code_label">Código Downloader</string>
+    <string name="field_code_placeholder">Ej. 28544 o 730116</string>
+    <string name="field_code_helper">Números o letras sin espacios (máx. 20 caracteres)</string>
+    <string name="btn_publish_go">Publicar</string>
+    <string name="btn_save_changes">Guardar cambios</string>
+    <string name="validation_app_name_required">Escribe el nombre de la aplicación.</string>
+    <string name="validation_app_name_too_long">Máximo 60 caracteres para el nombre.</string>
+    <string name="validation_code_required">Escribe el código Downloader.</string>
+    <string name="validation_code_invalid">Usa solo números, letras, guiones o puntos (sin espacios).</string>
+    <string name="validation_code_too_long">El código puede tener máximo 20 caracteres.</string>
+
+    <!-- Admin Moderation & Remote Control -->
+    <string name="admin_panel_title">Panel de Administrador</string>
+    <string name="admin_panel_cd">Abrir panel de administrador</string>
+    <string name="admin_badge">ADMIN</string>
+    <string name="admin_live_info_note">Los cambios se aplican en vivo a todos los usuarios. Tu cuenta Admin nunca se bloquea para que siempre puedas entrar.</string>
+    <string name="admin_section_kill_switch">Kill Switch (Modo mantenimiento)</string>
+    <string name="admin_kill_switch_desc">Bloquea el acceso al instante con una pantalla de aviso personalizada.</string>
+    <string name="admin_kill_switch_msg_label">Mensaje de mantenimiento</string>
+    <string name="admin_kill_switch_msg_default">Estamos realizando mejoras en Downloader Comunitario. Volvemos pronto.</string>
+    <string name="admin_section_force_update">Actualización forzosa</string>
+    <string name="admin_force_update_desc">Esta APK tiene código de versión %1$d. Si pones un número mayor, las versiones viejas verán la guía de descarga en 3 pasos.</string>
+    <string name="admin_min_version_label">Versión mínima obligatoria (número)</string>
+    <string name="admin_update_msg_label">Mensaje de actualización</string>
+    <string name="admin_update_code_label">Código Downloader de la nueva APK (opcional)</string>
+    <string name="admin_update_url_label">Enlace directo HTTPS de la nueva APK (opcional)</string>
+    <string name="admin_update_tip">Tip: puedes poner tu enlace de Telegram, GitHub, MediaFire o un código de Downloader. La pantalla mostrará automáticamente pasos simples para instalarla.</string>
+    <string name="admin_section_banner">Banner de aviso en vivo</string>
+    <string name="admin_banner_desc">Muestra un anuncio naranja fijo arriba del listado para todos los usuarios.</string>
+    <string name="admin_banner_msg_label">Texto del anuncio</string>
+    <string name="admin_section_banned">Usuarios bloqueados (%1$d)</string>
+    <string name="admin_no_banned_users">No hay usuarios bloqueados actualmente.</string>
+    <string name="admin_unban_action">Desbloquear</string>
+    <string name="admin_save_config">Guardar y aplicar en vivo</string>
+    <string name="admin_validation_min_version">Ingresa un número válido entre 1 y 999999.</string>
+    <string name="admin_validation_url">El enlace debe comenzar con https:// o quedar vacío.</string>
+    <string name="admin_validation_code">Código inválido (sin espacios, máx. 20 caracteres).</string>
+    <string name="admin_action_verify">Marcar como verificado</string>
+    <string name="admin_action_unverify">Quitar verificación</string>
+    <string name="admin_action_pin">Fijar arriba</string>
+    <string name="admin_action_unpin">Desfijar publicación</string>
+    <string name="admin_action_clear_reports">Limpiar reportes (%1$d)</string>
+    <string name="admin_action_ban_user">Bloquear a %1$s</string>
+    <string name="admin_active_maintenance_pill">Mantenimiento activo (vista Admin)</string>
+    <string name="admin_active_update_pill">Update forzoso v%1$d activo (vista Admin)</string>
+
+    <!-- Blocking Screens & Ban Notice -->
+    <string name="maintenance_screen_badge">MANTENIMIENTO EN CURSO</string>
+    <string name="maintenance_screen_title">App en mantenimiento</string>
+    <string name="maintenance_screen_default">Estamos realizando mejoras para que todo funcione mejor. Vuelve a intentarlo en unos minutos.</string>
+    <string name="maintenance_screen_reassurance">No desinstales la app: el acceso volverá automáticamente en cuanto terminemos.</string>
+    <string name="force_update_screen_badge">NUEVA VERSIÓN DISPONIBLE</string>
+    <string name="force_update_screen_title">Actualiza tu aplicación</string>
+    <string name="force_update_screen_default">Hay una versión más nueva de Downloader Comunitario con mejoras importantes. Actualiza para seguir usando la comunidad.</string>
+    <string name="force_update_version_info">Tu versión: %1$s (código %2$d)  •  Requerida: código %3$d</string>
+    <string name="force_update_open_link">Descargar actualización</string>
+    <string name="force_update_guide_title">¿Cómo actualizar en 3 pasos simples?</string>
+    <string name="force_update_step_url_1_title">Toca «Descargar actualización»</string>
+    <string name="force_update_step_url_1_desc">Se abrirá tu navegador para bajar el archivo. Si pregunta, elige «Descargar de todos modos».</string>
+    <string name="force_update_step_url_2_title">Abre el archivo descargado</string>
+    <string name="force_update_step_url_2_desc">Toca la notificación de descarga completada o busca el archivo en tu carpeta Descargas.</string>
+    <string name="force_update_step_url_3_title">Toca «Actualizar» o «Instalar»</string>
+    <string name="force_update_step_url_3_desc">Si Android pide permiso, activa «Permitir desde esta fuente». Tus datos y favoritos no se borran.</string>
+    <string name="force_update_step_code_1_title">Copia el código Downloader</string>
+    <string name="force_update_step_code_1_desc">Toca el botón naranja «Copiar» de arriba para guardar el código de la nueva versión.</string>
+    <string name="force_update_step_code_2_title">Pégalo en la app Downloader</string>
+    <string name="force_update_step_code_2_desc">Abre Downloader en tu celular o TV, pega el código en la barra y pulsa «Go».</string>
+    <string name="force_update_step_code_3_title">Toca «Instalar» al terminar</string>
+    <string name="force_update_step_code_3_desc">La nueva versión se instala encima sin borrar tus favoritos ni tu perfil.</string>
+    <string name="force_update_safe_note">No hace falta desinstalar la versión actual; instalar encima conserva tus datos.</string>
+    <string name="banned_notice_title">Cuenta suspendida</string>
+    <string name="banned_notice_body">Motivo: %1$s. Solo puedes consultar códigos mientras tu cuenta esté suspendida.</string>
+
+    <!-- In-App Help & Guide Sheet -->
+    <string name="action_help_guide">Cómo usar la app</string>
+    <string name="action_help_guide_cd">Abrir guía de ayuda</string>
+    <string name="help_sheet_title">Guía de Downloader Comunitario</string>
+    <string name="help_sheet_subtitle">Todo lo que necesitas saber para usar códigos y participar.</string>
+    <string name="help_section_how_title">¿Cómo usar un código Downloader?</string>
+    <string name="help_how_step_1_title">Copia el código que te interese</string>
+    <string name="help_how_step_1_desc">Toca el botón «Copiar» en cualquier tarjeta del listado para guardarlo.</string>
+    <string name="help_how_step_2_title">Abre la app Downloader</string>
+    <string name="help_how_step_2_desc">Pega el código en el buscador de Downloader (en tu celular, Fire TV o Android TV) y presiona «Go».</string>
+    <string name="help_how_step_3_title">Descarga y apoya a la comunidad</string>
+    <string name="help_how_step_3_desc">Si el código funciona bien, dale corazón para que suba al Top. Si dejó de andar, repórtalo desde los 3 puntos (⋮).</string>
+    <string name="help_section_badges_title">¿Qué significan las etiquetas?</string>
+    <string name="help_badge_top_desc">Los códigos con más corazones de la comunidad.</string>
+    <string name="help_badge_verified_desc">Código revisado y confirmado por un administrador.</string>
+    <string name="help_badge_pinned_desc">Publicación destacada fija al principio del muro.</string>
+    <string name="help_badge_reported_desc">Varios usuarios avisaron que podría estar caído.</string>
+    <string name="help_section_account_title">Anónimo vs. Cuenta de Google</string>
+    <string name="help_account_desc">En modo anónimo puedes ver, copiar, guardar favoritos y dar corazones. Con Google además puedes publicar tus propios códigos y mantener tu perfil sincronizado.</string>
+    <string name="help_app_version_footer">Downloader Comunitario · Versión %1$s (código %2$d)</string>
+
+    <!-- Dialogs & Feedback -->
+    <string name="delete_dialog_title">¿Eliminar publicación?</string>
+    <string name="delete_dialog_message">Se eliminará «%1$s» (%2$s) de la comunidad permanentemente.</string>
+    <string name="ban_dialog_title">¿Bloquear a %1$s?</string>
+    <string name="ban_dialog_reason_label">Motivo del bloqueo</string>
+    <string name="ban_dialog_reason_default">Publicación de spam o códigos falsos</string>
+    <string name="ban_dialog_confirm">Bloquear usuario</string>
+    <string name="report_dialog_title">¿Reportar código caído?</string>
+    <string name="report_dialog_message">¿Confirmas que el código %1$s de «%2$s» ya no funciona? Esto avisará a la comunidad.</string>
+    <string name="report_dialog_confirm">Reportar</string>
+    <string name="snackbar_code_copied">Código %1$s copiado al portapapeles</string>
+    <string name="snackbar_post_published">¡Código publicado en la comunidad!</string>
+    <string name="snackbar_post_updated">Publicación actualizada</string>
+    <string name="snackbar_post_deleted">Publicación eliminada</string>
+    <string name="snackbar_bookmark_added">Guardado en tus favoritos</string>
+    <string name="snackbar_bookmark_removed">Quitado de tus favoritos</string>
+    <string name="snackbar_report_sent">Gracias, reporte de código caído enviado</string>
+    <string name="snackbar_config_saved">Configuración remota aplicada en vivo</string>
+    <string name="snackbar_moderation_saved">Moderación actualizada</string>
+    <string name="snackbar_user_banned">Usuario bloqueado correctamente</string>
+    <string name="snackbar_user_unbanned">Usuario desbloqueado</string>
+    <string name="snackbar_action_error">No se pudo completar la acción. Revisa tu conexión.</string>
+    <string name="empty_feed_title">Aún no hay códigos publicados</string>
+    <string name="empty_feed_body">Sé el primero en compartir un código Downloader con la comunidad.</string>
+    <string name="empty_bookmarks_title">Sin códigos guardados</string>
+    <string name="empty_bookmarks_body">Toca el ícono de marcador en cualquier publicación para guardarla aquí.</string>
+    <string name="empty_mine_title">Todavía no has publicado códigos</string>
+    <string name="empty_mine_body">Toca «Publicar código» para compartir tu aplicación favorita.</string>
+    <string name="empty_search_title">Sin resultados</string>
+    <string name="empty_search_body">No encontramos ninguna aplicación o código que coincida con tu búsqueda o categoría.</string>
+    <string name="error_loading_title">Error al cargar la comunidad</string>
+    <string name="share_text_template">%1$s — Código Downloader: %2$s (compartido desde Downloader Comunitario)</string>
+
+    <!-- User Profile & Telegram -->
+    <string name="action_my_profile">Mi perfil</string>
+    <string name="action_my_profile_cd">Abrir mi perfil</string>
+    <string name="profile_sheet_title">Mi perfil</string>
+    <string name="profile_sheet_subtitle">Personaliza tu nombre visible, tu foto o avatar y el enlace de tu canal de Telegram.</string>
+    <string name="profile_display_name_label">Nombre público</string>
+    <string name="profile_display_name_placeholder">Tu nombre o alias en la comunidad</string>
+    <string name="profile_photo_url_label">Foto de perfil (URL HTTPS opcional)</string>
+    <string name="profile_photo_url_placeholder">https://ejemplo.com/mi-foto.jpg</string>
+    <string name="profile_photo_use_google">Usar foto de Google</string>
+    <string name="profile_photo_clear">Quitar foto</string>
+    <string name="profile_avatar_section_label">Avatar Downloader (si no usas foto)</string>
+    <string name="profile_telegram_label">Canal o grupo de Telegram (opcional)</string>
+    <string name="profile_telegram_placeholder">https://t.me/tu_canal o @tu_canal</string>
+    <string name="profile_telegram_helper">Solo enlaces oficiales de t.me o telegram.me</string>
+    <string name="profile_save_button">Guardar perfil</string>
+    <string name="profile_validation_name_required">Escribe un nombre público.</string>
+    <string name="profile_validation_name_too_long">Máximo 50 caracteres para el nombre.</string>
+    <string name="profile_validation_photo_invalid">La foto debe ser un enlace https:// válido (máx. 500 caracteres).</string>
+    <string name="profile_validation_telegram_invalid">Usa un enlace válido de Telegram, por ejemplo https://t.me/tu_canal.</string>
+    <string name="snackbar_profile_saved">Perfil actualizado correctamente</string>
+    <string name="profile_dialog_stats_codes_one">1 código</string>
+    <string name="profile_dialog_stats_codes">%1$d códigos</string>
+    <string name="profile_dialog_stats_hearts_one">1 corazón</string>
+    <string name="profile_dialog_stats_hearts">%1$d corazones</string>
+    <string name="profile_dialog_open_telegram">Ir al canal de Telegram</string>
+    <string name="profile_dialog_no_telegram">Este usuario aún no vinculó un canal de Telegram.</string>
+    <string name="profile_dialog_edit_own">Editar mi perfil</string>
+    <string name="profile_dialog_close">Cerrar</string>
+    <string name="profile_telegram_badge">Telegram</string>
+    <string name="profile_view_author_cd">Ver perfil de %1$s</string>
+    <string name="profile_avatar_cd">Avatar de %1$s</string>
+
+    <!-- Anonymous Guest Mode & Google Registration Upgrade -->
+    <string name="auth_sign_in_anonymous">Entrar como anónimo</string>
+    <string name="auth_anonymous_hint">Anónimo: explora, copia y vota. Google: publica códigos y sincroniza tu cuenta.</string>
+    <string name="auth_anonymous_dialog_title">Entrar como anónimo</string>
+    <string name="auth_anonymous_dialog_body">Elige el nombre con el que aparecerás en la comunidad. Podrás ver códigos, dar corazones y guardar favoritos; para publicar solo vincula tu cuenta de Google.</string>
+    <string name="auth_anonymous_name_label">Tu nombre o alias</string>
+    <string name="auth_anonymous_name_placeholder">Ej. CarlosTV, Invitado</string>
+    <string name="auth_anonymous_confirm">Entrar</string>
+    <string name="auth_anonymous_error_disabled">El modo anónimo no está disponible en este momento. Inicia sesión con Google.</string>
+    <string name="guest_badge">ANÓNIMO</string>
+    <string name="guest_banner_title">Modo anónimo</string>
+    <string name="guest_banner_compact">Modo anónimo · Solo lectura</string>
+    <string name="guest_banner_subtitle">Puedes ver, copiar y dar corazones. Regístrate con Google para publicar códigos.</string>
+    <string name="guest_action_register_google">Registrarme con Google</string>
+    <string name="guest_action_connect_short">Conectar</string>
+    <string name="guest_menu_link_google">Vincular cuenta de Google</string>
+    <string name="guest_publish_dialog_title">Regístrate para publicar</string>
+    <string name="guest_publish_dialog_body">Estás navegando como anónimo. Para subir códigos Downloader a la comunidad y evitar spam, continúa con tu cuenta de Google. Tus favoritos, corazones y perfil se conservarán.</string>
+    <string name="guest_empty_mine_title">Publica tus propios códigos</string>
+    <string name="guest_empty_mine_body">Conecta tu cuenta de Google para subir códigos Downloader y gestionar tus aportes.</string>
+    <string name="snackbar_google_linked">¡Cuenta vinculada con Google! Ya puedes publicar códigos</string>
+    <string name="publish_code_tip">Consejo: verifica el código en Downloader antes de subirlo para que la comunidad lo vote rápido.</string>
+
+    <!-- Verified Creators & Modders (Instagram / X-Style Anti-Cloning Badges) -->
+    <string name="creator_badge_creator">Creador verificado</string>
+    <string name="creator_badge_modder">Modder verificado</string>
+    <string name="creator_badge_official">Oficial</string>
+    <string name="creator_badge_short_creator">Creador</string>
+    <string name="creator_badge_short_modder">Modder</string>
+    <string name="creator_badge_short_official">Oficial</string>
+    <string name="creator_verified_cd">%1$s verificado</string>
+    <string name="creator_verified_anti_clone_note">Identidad confirmada por la administración para evitar clones y suplantación.</string>
+    <string name="admin_verify_creator_section">Verificación de perfil (Admin)</string>
+    <string name="admin_verify_creator_menu">Verificar perfil de %1$s</string>
+    <string name="admin_manage_creator_menu">Gestionar verificación de %1$s</string>
+    <string name="admin_revoke_creator_action">Quitar verificación</string>
+    <string name="admin_section_verified_creators">Perfiles verificados (%1$d)</string>
+    <string name="admin_no_verified_creators">Aún no hay creadores ni modders verificados. Toca el nombre de cualquier autor en una publicación para verificarlo.</string>
+    <string name="snackbar_creator_verified">Perfil verificado correctamente</string>
+    <string name="snackbar_creator_unverified">Verificación de perfil retirada</string>
+    <string name="help_badge_creator_desc">Creador o modder oficial verificado (anti-clones).</string>
+
+    <!-- Post Metadata (Version, Device Target, Short Notes) & Duplicate Check -->
+    <string name="device_all">Celular y TV</string>
+    <string name="device_tv">Android TV / Fire TV</string>
+    <string name="device_mobile">Solo celular</string>
+    <string name="device_short_tv">TV</string>
+    <string name="device_short_mobile">Móvil</string>
+    <string name="field_device_target_label">Dispositivo compatible</string>
+    <string name="field_app_version_label">Versión (opcional)</string>
+    <string name="field_app_version_placeholder">Ej. v4.2</string>
+    <string name="field_notes_label">Nota corta (opcional)</string>
+    <string name="field_notes_placeholder">Ej. Sin anuncios, ideal para Fire TV</string>
+    <string name="duplicate_code_warning_title">Este código ya está publicado</string>
+    <string name="duplicate_code_warning_body">«%1$s» (por %2$s) ya usa el código %3$s. Revisa la publicación existente para evitar duplicados.</string>
+    <string name="duplicate_code_view_existing">Ver existente</string>
+    <string name="btn_publish_anyway">Publicar de todos modos</string>
+
+    <!-- Verified Filter, Author Filter & Creators Directory -->
+    <string name="filter_only_verified">Verificados</string>
+    <string name="filter_author_showing">Aportes de %1$s</string>
+    <string name="filter_author_clear">Quitar filtro</string>
+    <string name="profile_dialog_view_posts_one">Ver su código (1)</string>
+    <string name="profile_dialog_view_posts">Ver sus códigos (%1$d)</string>
+    <string name="action_creators_directory">Creadores verificados</string>
+    <string name="action_creators_directory_cd">Abrir directorio de creadores y modders verificados</string>
+    <string name="creators_sheet_title">Creadores y Modders</string>
+    <string name="creators_sheet_subtitle">Perfiles oficiales verificados para descargar sin riesgo de clones.</string>
+    <string name="creators_filter_all">Todos</string>
+    <string name="creators_empty_title">Sin perfiles verificados todavía</string>
+    <string name="creators_empty_body">Cuando la administración verifique creadores o modders oficiales aparecerán listados aquí con sus canales y aportes.</string>
+    <string name="creators_action_view_codes">Ver códigos</string>
+    <string name="creators_action_telegram">Telegram</string>
+
+    <!-- Push Notifications, Pagination & Community Rules/Privacy -->
+    <string name="notif_channel_name">Novedades de la comunidad</string>
+    <string name="notif_channel_desc">Avisos de nuevos códigos verificados, actualizaciones y anuncios importantes.</string>
+    <string name="action_enable_notifications">Activar avisos Push</string>
+    <string name="action_notifications_enabled">Avisos Push activos</string>
+    <string name="snackbar_notifications_enabled">¡Avisos Push activados! Recibirás novedades y actualizaciones.</string>
+    <string name="snackbar_notifications_denied">Permiso de avisos denegado. Puedes activarlo en Ajustes del dispositivo.</string>
+    <string name="action_load_more_codes">Cargar más códigos</string>
+    <string name="label_showing_codes_count">Mostrando %1$d códigos cargados</string>
+    <string name="help_section_notifications_title">Avisos de novedades (Push)</string>
+    <string name="help_section_notifications_desc">Activa los avisos para enterarte cuando haya nuevos códigos verificados o una actualización de la app.</string>
+    <string name="help_section_privacy_title">Normas y privacidad</string>
+    <string name="help_rules_item_1">• Comparte solo códigos Downloader reales y probados. El spam, clones o suplantación conllevan bloqueo.</string>
+    <string name="help_rules_item_2">• Reporta los códigos caídos desde los 3 puntos (⋮) para mantener la lista limpia para todos.</string>
+    <string name="help_privacy_note">Privacidad: en modo anónimo no guardamos tu correo. Con Google solo usamos tu identificador y nombre público para tus aportes y favoritos. Los códigos que publiques y tu enlace de Telegram (si lo agregas) son visibles para la comunidad. Usamos métricas anónimas y reportes de errores para mejorar la estabilidad de la app.</string>
+</resources>

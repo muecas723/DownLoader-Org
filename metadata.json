@@ -1,0 +1,6 @@
+{
+  "name": "Downloader Comunitario",
+  "description": "Comunidad para compartir, descubrir y votar códigos Downloader de aplicaciones favoritas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
