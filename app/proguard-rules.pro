@@ -12,10 +12,15 @@
 #   public *;
 #}
 
-# Uncomment this to preserve the line number information for
-# debugging stack traces.
-#-keepattributes SourceFile,LineNumberTable
+# Keep line numbers, annotations, and generic signatures for Firebase Crashlytics & Firestore
+-keepattributes SourceFile,LineNumberTable,*Annotation*,Signature,InnerClasses,EnclosingMethod
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
-#-renamesourcefileattribute SourceFile
+# Keep all Firestore POJO models, @Keep entities, and enums used in serialization
+-keep class com.example.data.** { *; }
+-keepclassmembers enum com.example.data.** {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
+
+# Keep Firebase Cloud Messaging service entry point
+-keep class com.example.notifications.CommunityMessagingService { *; }
